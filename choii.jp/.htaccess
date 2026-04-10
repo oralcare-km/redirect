@@ -1,0 +1,4 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule .* https://www.oralcare.co.jp/information/2600 [R=301,L]
+</IfModule>
