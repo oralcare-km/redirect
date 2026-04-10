@@ -8,3 +8,11 @@ pass:（サーバーパスワード）
 ssh -i ~/.ssh/repo_devoralcare oralcare-web@oralcare-web.sakura.ne.jp
 Pass:oralcare(このsshのパスワード)
 
+
+◾️github接続テスト
+ssh -T git@github.com
+
+
+git clone git@github.com:ユーザー名/リポジトリ.git
+git pull
+git push
