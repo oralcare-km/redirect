@@ -1,0 +1,10 @@
+
+◾️パスワード
+ssh oralcare-web@oralcare-web.sakura.ne.jp
+pass:（サーバーパスワード）
+
+
+◾️ローカルのsshを指定してログイン
+ssh -i ~/.ssh/repo_devoralcare oralcare-web@oralcare-web.sakura.ne.jp
+Pass:oralcare(このsshのパスワード)
+
