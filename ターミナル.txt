@@ -12,7 +12,18 @@ Pass:oralcare(このsshのパスワード)
 ◾️github接続テスト
 ssh -T git@github.com
 
+◾️githubコマンド
+まずは
+cd /home/oralcare-web/www/指定フォルダ
+に移動
 
+1.クローンする
 git clone git@github.com:ユーザー名/リポジトリ.git
-git pull
+
+2. クローン後は下記のみで
+
+2−1.GitHubにプッシュ
 git push
+
+2-2.プッシュしたmainからpullで更新
+git pull origin main
